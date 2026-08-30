@@ -48,13 +48,6 @@ A fully functional, responsive calculator web application built with **HTML, CSS
 
 ---
 
-## 🚀 Live Demo
-
-**[View Calculator Live](https://codealpha-calculator.netlify.app/)**
-*Or open `index.html` directly in your browser*
-
----
-
 ## 📝 File Breakdown
 
 ### 1. **index.html** — Page Structure
